@@ -12,7 +12,8 @@ freqs:
 
 .section .text
 _start:
-    lea r8, [rip + input]
+    .equ p_input r8
+    lea p_input, [rip + input]
     lea r9, [rip + freqs] # freq base address
 
     mov rax, 0
